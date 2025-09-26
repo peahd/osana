@@ -20,6 +20,11 @@
             <artifactId>sana-system</artifactId>
             <version>${revision}</version>
         </dependency>
+        <dependency>
+            <groupId>com.sana</groupId>
+            <artifactId>sana-abutment</artifactId>
+            <version>${revision}</version>
+        </dependency>
 
     </dependencies>
 
