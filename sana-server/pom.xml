@@ -22,7 +22,7 @@
         </dependency>
         <dependency>
             <groupId>com.sana</groupId>
-            <artifactId>sana-abutment</artifactId>
+            <artifactId>sana-devices</artifactId>
             <version>${revision}</version>
         </dependency>
 
